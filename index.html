@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 关于土豆大军进攻</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#1e40af',
+                        dark: '#1e293b',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+            .hover-lift {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark font-sans">
+    <!-- 导航栏 -->
+    <nav id="navbar" class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 transition-custom">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-primary flex items-center gap-2">
+                <i class="fa fa-code"></i>
+                <span>土豆大军进攻</span>
+            </a>
+            
+            <!-- 桌面端导航 -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="hover:text-primary transition-custom">关于我</a>
+                <a href="#projects" class="hover:text-primary transition-custom">我的一些东西</a>
+                <a href="#contact" class="hover:text-primary transition-custom">联系我</a>
+                <a href="https://github.com/1145TUDOU" target="_blank" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary transition-custom">
+                    <i class="fa fa-github mr-2"></i>我的GitHub
+                </a>
+            </div>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="menuBtn" class="md:hidden text-dark text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端导航 -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <a href="#about" class="hover:text-primary transition-custom py-2">关于我</a>
+                <a href="#projects" class="hover:text-primary transition-custom py-2">项目作品</a>
+                <a href="#skills" class="hover:text-primary transition-custom py-2">技能专长</a>
+                <a href="#contact" class="hover:text-primary transition-custom py-2">联系我</a>
+                <a href="https://github.com/1TUDOU0918" target="_blank" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary transition-custom text-center">
+                    <i class="fa fa-github mr-2"></i>我的GitHub主页
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页英雄区 -->
+    <header class="pt-28 pb-16 md:pt-40 md:pb-24 px-4 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <img src="./Photo/toux.jpg" alt="个人头像" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-white shadow-lg mx-auto md:mx-0">
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-shadow">
+                        你好，我是 <span class="text-primary">土豆大军进攻</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-600 mb-8">
+                        一名小学生
+                    </p>
+                    <p class="text-gray-700 mb-8 text-lg">
+                        热衷于魔改巨硬的操作系统。
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                        <a href="#projects" class="bg-primary text-white px-6 py-3 rounded-md hover:bg-secondary transition-custom">
+                            查看我的作品
+                        </a>
+                        <a href="#contact" class="border-2 border-primary text-primary px-6 py-3 rounded-md hover:bg-primary/5 transition-custom">
+                            联系我
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于我部分 -->
+    <section id="about" class="py-16 md:py-24 px-4 bg-white">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">关于我</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        我是一名小学生，我热衷于魔改巨硬的操作系统。我当然不是最好的，我会继续努力。
+                    </p>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        我霍霍电脑时几年前，从那以后，我就天天捣鼓电脑。
+                    </p>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        我的B站个人主页：https://space.bilibili.com/3546592036522968?spm_id_from=333.1007.0.0。
+                    </p>
+                        <a href="#" class="text-gray-600 hover:text-primary transition-custom text-xl">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目作品部分 -->
+    <section id="projects" class="py-16 md:py-24 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">我的一些东西</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p>这是我的制作的一些东西的系列。点击“查看项目”了解该系列，你也可以在我的B站个人空间查看我的合集以查看我的系统。</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 项目1 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src="./Photo/XianBeiOS11/xianbei.png" alt="项目1 - Web应用程序" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">魔改的操作汐桶</h3>
+                        <p class="text-gray-600 mb-4">这是我制作的一些魔改的系统。</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="system.html" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 项目2 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src="./Photo/virus.jpg" alt="项目2 - 移动应用" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">病毒程序</h3>
+                        <p class="text-gray-600 mb-4">这是我写的一些病毒，严禁恶意传播，后果自负，作者无任何责任</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="virus.html" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 项目3 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src="./Photo/bai.png" alt="项目3 - API服务" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">该功能暂未上线</h3>
+                        <p class="text-gray-600 mb-4">该功能暂未上线。</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="#" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 项目4 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src="./Photo/bai.png" alt="11" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">该功能暂未上线</h3>
+                        <p class="text-gray-600 mb-4">该功能暂未上线。</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="#" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 项目5 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src=".//Photo/bai.png" alt="11" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">该功能暂未上线</h3>
+                        <p class="text-gray-600 mb-4">该功能暂未上线。</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="#" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 项目6 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover-lift">
+                    <img src="./Photo/bai.png" alt="11" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">该功能暂未上线</h3>
+                        <p class="text-gray-600 mb-4">该功能暂未上线。</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                        </div>
+                        <a href="#" class="text-primary hover:text-secondary transition-custom font-medium flex items-center">
+                            查看项目 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 联系我部分 -->
+    <section id="contact" class="py-16 md:py-24 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">联系我</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-1 gap-10">
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <h3 class="text-2xl font-semibold mb-6">联系方式</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fa fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">我的邮箱</h4>
+                                <p class="text-gray-600">Bilibili11451419180@outlook.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fa fa-map-marker text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-1">所在地</h4>
+                                <p class="text-gray-600">中国的某个地方</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-10 px-4">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center">
+                <p>&copy; 2025 ~ 至今 Tudou Corporation. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
